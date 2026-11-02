@@ -1,6 +1,6 @@
 module tb;
     logic clk = 0, reset = 1;
-    logic [3:0]a; 
+    logic [3:0] a; 
     logic y, y_expected;
     int fd,vectornum=0,errors=0;
 
